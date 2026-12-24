@@ -1,0 +1,1 @@
+-- Schema is created idempotently by backend/src/database/init.js. See that file for the canonical CREATE TABLE statements.

@@ -1,0 +1,2 @@
+-- Demo admin and a clearly unverified sample blood bank are inserted by npm run db:init.
+-- No real donor or stock records are fabricated.
